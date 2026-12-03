@@ -9,8 +9,13 @@ Which facts about a driver, their car and their driving record best show if some
 "Car Insurance Data" by Sagnik Roy on Kaggle:
 https://www.kaggle.com/datasets/sagnik1511/car-insurance-data
 
-The licence is Unknown, so the data file is not uploaded here.
-To run the notebook, download Car_Insurance_Claim.csv from the link above and put it in the data/ folder.
+The licence is Unknown. The data file (Car_Insurance_Claim.csv) is included in the data/ folder.
+
+## Folders
+- data/ - the raw dataset (the notebook also saves prepared train/test files here)
+- notebooks/ - the CRISP-DM notebook
+- figures/ - charts saved from the notebook
+- paper/ - the conference-style paper
 
 ## How to run
 1. pip install -r requirements.txt
